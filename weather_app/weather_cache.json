@@ -1,0 +1,170 @@
+{
+    "10.2375144,-67.5890216,auto": {
+        "timestamp": 1775664773.3144708,
+        "data": {
+            "latitude": 10.25,
+            "longitude": -67.625,
+            "generationtime_ms": 0.060439109802246094,
+            "utc_offset_seconds": -14400,
+            "timezone": "America/Caracas",
+            "timezone_abbreviation": "GMT-4",
+            "elevation": 448.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "temperature_2m": "°C",
+                "weather_code": "wmo code",
+                "relative_humidity_2m": "%",
+                "wind_speed_10m": "km/h"
+            },
+            "current": {
+                "time": "2026-04-08T12:00",
+                "interval": 900,
+                "temperature_2m": 30.7,
+                "weather_code": 2,
+                "relative_humidity_2m": 54,
+                "wind_speed_10m": 25.3
+            }
+        }
+    },
+    "51.5074456,-0.1277653,Europe/London": {
+        "timestamp": 1775699198.9456205,
+        "data": {
+            "latitude": 51.51147,
+            "longitude": -0.13078308,
+            "generationtime_ms": 0.11849403381347656,
+            "utc_offset_seconds": 3600,
+            "timezone": "Europe/London",
+            "timezone_abbreviation": "GMT+1",
+            "elevation": 16.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "temperature_2m": "°C",
+                "weather_code": "wmo code",
+                "relative_humidity_2m": "%",
+                "wind_speed_10m": "km/h"
+            },
+            "current": {
+                "time": "2026-04-09T02:45",
+                "interval": 900,
+                "temperature_2m": 16.9,
+                "weather_code": 0,
+                "relative_humidity_2m": 66,
+                "wind_speed_10m": 6.8
+            }
+        }
+    },
+    "4.6533817,-74.0836331,America/Bogota": {
+        "timestamp": 1775699177.5791924,
+        "data": {
+            "latitude": 4.625,
+            "longitude": -74.125,
+            "generationtime_ms": 0.08213520050048828,
+            "utc_offset_seconds": -18000,
+            "timezone": "America/Bogota",
+            "timezone_abbreviation": "GMT-5",
+            "elevation": 2554.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "temperature_2m": "°C",
+                "weather_code": "wmo code",
+                "relative_humidity_2m": "%",
+                "wind_speed_10m": "km/h"
+            },
+            "current": {
+                "time": "2026-04-08T20:45",
+                "interval": 900,
+                "temperature_2m": 15.1,
+                "weather_code": 3,
+                "relative_humidity_2m": 78,
+                "wind_speed_10m": 5.1
+            }
+        }
+    },
+    "40.416782,-3.703507,Europe/Madrid": {
+        "timestamp": 1775699272.1594172,
+        "data": {
+            "latitude": 40.4375,
+            "longitude": -3.6875,
+            "generationtime_ms": 0.06115436553955078,
+            "utc_offset_seconds": 7200,
+            "timezone": "Europe/Madrid",
+            "timezone_abbreviation": "GMT+2",
+            "elevation": 666.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "temperature_2m": "°C",
+                "weather_code": "wmo code",
+                "relative_humidity_2m": "%",
+                "wind_speed_10m": "km/h"
+            },
+            "current": {
+                "time": "2026-04-09T03:45",
+                "interval": 900,
+                "temperature_2m": 9.5,
+                "weather_code": 0,
+                "relative_humidity_2m": 84,
+                "wind_speed_10m": 6.5
+            }
+        }
+    },
+    "10.5060934,-66.9146008,America/Caracas": {
+        "timestamp": 1775699299.176977,
+        "data": {
+            "latitude": 10.5,
+            "longitude": -66.875,
+            "generationtime_ms": 0.07939338684082031,
+            "utc_offset_seconds": -14400,
+            "timezone": "America/Caracas",
+            "timezone_abbreviation": "GMT-4",
+            "elevation": 929.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "temperature_2m": "°C",
+                "weather_code": "wmo code",
+                "relative_humidity_2m": "%",
+                "wind_speed_10m": "km/h"
+            },
+            "current": {
+                "time": "2026-04-08T21:45",
+                "interval": 900,
+                "temperature_2m": 24.6,
+                "weather_code": 2,
+                "relative_humidity_2m": 67,
+                "wind_speed_10m": 7.1
+            }
+        }
+    },
+    "19.4326296,-99.1331785,auto": {
+        "timestamp": 1775699311.0500562,
+        "data": {
+            "latitude": 19.375,
+            "longitude": -99.125,
+            "generationtime_ms": 0.05519390106201172,
+            "utc_offset_seconds": -21600,
+            "timezone": "America/Mexico_City",
+            "timezone_abbreviation": "GMT-6",
+            "elevation": 2230.0,
+            "current_units": {
+                "time": "iso8601",
+                "interval": "seconds",
+                "temperature_2m": "°C",
+                "weather_code": "wmo code",
+                "relative_humidity_2m": "%",
+                "wind_speed_10m": "km/h"
+            },
+            "current": {
+                "time": "2026-04-08T19:45",
+                "interval": 900,
+                "temperature_2m": 15.5,
+                "weather_code": 80,
+                "relative_humidity_2m": 76,
+                "wind_speed_10m": 2.3
+            }
+        }
+    }
+}
